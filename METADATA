@@ -7,11 +7,12 @@ third_party {
     type: HOMEPAGE
     value: "https://asm.ow2.io/"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://gitlab.ow2.org/asm/asm.git"
+    version: "c55dc7bdd8e47a22d22ce74f9c66a1ea08e29050"
+    closest_version: "ASM_9_8"
   }
-  version: "9.8"
   last_upgrade_date { year: 2025 month: 6 day: 6 }
   license_type: NOTICE
 }
